@@ -1,0 +1,267 @@
+/* ==========================================================================
+   1. Base Reset & Typography
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #2c3e50;
+    line-height: 1.7;
+}
+
+/* ==========================================================================
+   2. Header & Navigation Links
+   ========================================================================== */
+.header {
+    background-color: royalblue;
+    padding: 1.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.nav a {
+    text-decoration: none;
+    color: floralwhite;
+    margin: 0 1rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: #3498db; /* Interactive accent color */
+}
+
+/* ==========================================================================
+   3. About Me Section (Educator Intro)
+   ========================================================================== */
+.about-section {
+    padding: 4rem 1.5rem;
+    background-color: lightpink;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-container {
+    display: flex;
+    flex-direction: column-reverse; /* Puts image above text on mobile */
+    align-items: center;
+    gap: 3rem;
+}
+
+.about-text h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: royalblue;
+    position: relative;
+}
+
+.about-text p {
+    margin-bottom: 1.2rem;
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: cover; /* Keeps profile pic from stretching distortion */
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border: 4px solid #f0f4f8;
+}
+
+/* ==========================================================================
+   4. Projects Section (Grid Layout)
+   ========================================================================== */
+.projects-section {
+    padding: 5rem 1.5rem;
+    background-color: lightcyan
+}
+
+.projects-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    color: royalblue;
+}
+
+.card-container {
+    display: grid;
+    /* Automatically controls columns based on screen width */
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 2.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden; /* Cleans card boundary edges */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hover effect: Interactive lift */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Styling your inline card images */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Forces screenshots to crop beautifully instead of squishing */
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+}
+
+.card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    flex-grow: 1; /* Pushes the button perfectly to the bottom regardless of text height */
+}
+
+.btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #3498db;
+    color: #ffffff;
+    padding: 0.7rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+}
+
+/* ==========================================================================
+   5. Contact Form Section
+   ========================================================================== */
+.contact-section {
+    padding: 5rem 1.5rem;
+    background-color: pink;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: royalblue;
+}
+
+.contact-form {
+    max-width: 550px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #dcdde1;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #f8f9fa;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    border-color: #3498db;
+    background-color: #ffffff;
+}
+
+.submit-btn {
+    background-color: indianred;
+    color: #ffffff;
+    padding: 1rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #1a252f;
+}
+
+/* ==========================================================================
+   6. Footer 
+   ========================================================================== */
+.footer {
+    background-color: royalblue;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    border-top: 1px solid white;
+}
+
+/* ==========================================================================
+   7. Media Queries (Desktop Layout Adjustment)
+   ========================================================================== */
+@media (min-width: 768px) {
+    .header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1.5rem 4rem;
+    }
+
+    .logo {
+        text-align: left;
+    }
+
+    .about-container {
+        flex-direction: row; /* Puts image next to text on computer screens */
+        justify-content: space-between;
+    }
+
+    .about-text {
+        flex: 1;
+    }
+}
